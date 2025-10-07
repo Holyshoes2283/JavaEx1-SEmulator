@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="SEmulator:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/SEmulator_jar</output-path>
+    <root id="archive" name="SEmulator.jar">
+      <element id="module-output" name="SEmulator" />
+    </root>
+  </artifact>
+</component>

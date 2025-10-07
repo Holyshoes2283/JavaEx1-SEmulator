@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/JavaEx1Final.iml" filepath="$PROJECT_DIR$/JavaEx1Final.iml" />
+      <module fileurl="file://$PROJECT_DIR$/MainModule/MainModule.iml" filepath="$PROJECT_DIR$/MainModule/MainModule.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SEmulator/SEmulator.iml" filepath="$PROJECT_DIR$/SEmulator/SEmulator.iml" />
+    </modules>
+  </component>
+</project>
